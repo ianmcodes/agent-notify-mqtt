@@ -1,0 +1,24 @@
+{
+  "name": "agent-notify-mqtt",
+  "version": "0.0.1",
+  "description": "Scripts for coding agents to send notifications to an MQTT broker",
+  "main": "index.mjs",
+  "type": "module",
+  "bin": "./index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ianmcodes/agent-notify-mqtt.git"
+  },
+  "author": "Ian McCall <ian@ianmccall.codes>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ianmcodes/agent-notify-mqtt/issues"
+  },
+  "homepage": "https://github.com/ianmcodes/agent-notify-mqtt#readme",
+  "dependencies": {
+    "mqtt": "^5.16.1"
+  }
+}
