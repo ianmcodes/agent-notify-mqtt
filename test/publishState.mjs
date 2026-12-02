@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { EventEmitter } from "node:events";
 import { test } from "node:test";
-import { parseArgs, publishState } from "../index.mjs";
+import { publishState } from "../src/publishState.mjs";
 
 function mockMqtt() {
   const client = new EventEmitter();
@@ -10,12 +10,6 @@ function mockMqtt() {
   client.end = (...args) => calls.end.push(args);
   return { calls, client, connect: (...args) => { calls.connect = args; return client; } };
 }
-
-test("parses options and treats valueless options as true", () => {
-  assert.deepEqual(parseArgs(["--agent", "Codex", "--verbose", "--state", "running"]), {
-    agent: "Codex", verbose: "true", state: "running",
-  });
-});
 
 test("publishes normalized identity and retained state", () => {
   const mqtt = mockMqtt();

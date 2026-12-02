@@ -1,6 +1,6 @@
 {
   "name": "@dapuck/agent-notify-mqtt",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Scripts for coding agents to send notifications to an MQTT broker",
   "main": "index.mjs",
   "type": "module",
